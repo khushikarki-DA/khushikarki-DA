@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hey there 👋
+
+I’m a Computer Science graduate and aspiring Data Analyst passionate about transforming raw data into meaningful insights. I enjoy working with data visualization, analytics, and problem-solving to support data-driven decision-making.
 
 <!--
 **khushikarki-DA/khushikarki-DA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
